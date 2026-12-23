@@ -11,7 +11,7 @@ Engineering physicist with expertise in machine learning, predictive modeling an
 | PhD in Engineering Physics | Materials science and electrochemistry |
 | MSc in Engineering Physics | Nuclear physics and gamma-ray spectroscopy |
 | Master's in Engineering (Data Science) | Machine learning, deep learning and statistical modeling |
-| BSc in Physics and Mathematics | Physics and mathematics |
+| BSc in Physics and Mathematics | Quantum electrodynamics (QED), worldline formalism |
 
 ## Technical Expertise
 
