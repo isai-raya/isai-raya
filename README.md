@@ -1,24 +1,22 @@
 # Isaí Raya Farías, Ph.D.
 
-**Physical Engineering · Data Science · Scientific Computing · Machine Learning · STEM Education**
+**Physical Engineering · Data Science · Scientific Computing**
 
-Ph.D. in Physical Engineering with a background in materials science, data science, experimental research, statistical analysis and computational modeling. Programming experience in Python, Java, Fortran, R and Wolfram Language, with applications in scientific computing and quantitative analysis.
-
-Experience in higher and upper-secondary education, scientific collaboration and the application of computational methods to engineering problems.
-
-Open to remote and collaborative opportunities in data science, engineering, scientific computing, applied research and STEM education.
+Ph.D. in Physical Engineering with experience in experimental research, materials characterization, statistical analysis and computational modeling. Background in machine learning, deep learning and STEM education.
 
 ## Technical Expertise
 
 | Area | Methods and tools |
 | :--- | :--- |
-| **Programming Languages** | Python, Java, Fortran and R |
-| **Machine Learning & Deep Learning** | Predictive modeling, supervised and unsupervised learning, neural networks |
-| **Data Science & Statistics** | Exploratory data analysis, statistical modeling, hypothesis testing, ANOVA and experimental data analysis |
-| **Scientific Computing** | Wolfram Mathematica, numerical methods, computational modeling and Monte Carlo simulation |
-| **Materials Science** | Materials synthesis, experimental characterization, X-ray diffraction (XRD) and Rietveld refinement |
-| **Scientific Software** | TOPAS, HighScore Expert and Geant4 |
-| **Data Visualization** | Power BI, Matplotlib and Plotly |
-| **Engineering & Research** | Experimental design, quantitative analysis, scientific visualization and technical documentation |
-| **Development Tools** | Git and GitHub |
-| **STEM Education** | Physics, mathematics, calculus, probability, statistics, biophysics and biostatistics |
+| **Programming** | Python, R, Java, Fortran |
+| **Data Science & AI** | Statistical modeling, machine learning, deep learning, Power BI |
+| **Scientific Computing** | Wolfram Mathematica, numerical methods, Geant4 |
+| **Materials & Engineering** | X-ray diffraction, Rietveld refinement, TOPAS, HighScore Expert |
+
+## Selected Projects
+
+- **Industrial Predictive Maintenance** — Compressor anomaly detection and time-aware evaluation using real operational data.
+- **Gamma Spectrum Lab** — Gamma-ray spectral analysis, Poisson peak fitting and uncertainty estimation.
+- **Microwave-Assisted Materials Research** — Experimental characterization and phase evolution of chalcopyrite-based systems.
+
+Open to remote opportunities in data science, engineering, scientific computing, applied research and STEM education.
