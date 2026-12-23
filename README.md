@@ -1,22 +1,35 @@
 # Isaí Raya Farías, Ph.D.
 
-**Physical Engineering · Data Science · Scientific Computing**
+**Machine Learning · Engineering Physics · Scientific Computing**
 
-Ph.D. in Physical Engineering with experience in experimental research, materials characterization, statistical analysis and computational modeling. Background in machine learning, deep learning and STEM education.
+Engineering physicist with expertise in machine learning, predictive modeling and statistical analysis, supported by doctoral research in materials science and experimental physics. Experience in numerical methods, scientific software, deep learning and STEM education.
+
+## Academic Background
+
+| Degree | Research focus |
+| :--- | :--- |
+| PhD in Engineering Physics | Materials science and electrochemistry |
+| MSc in Engineering Physics | Nuclear physics and gamma-ray spectroscopy |
+| Master's in Engineering (Data Science) | Machine learning, deep learning and statistical modeling |
+| BSc in Physics and Mathematics | Physics and mathematics |
 
 ## Technical Expertise
 
 | Area | Methods and tools |
 | :--- | :--- |
-| **Programming** | Python, R, Java, Fortran |
-| **Data Science & AI** | Statistical modeling, machine learning, deep learning, Power BI |
+| **Machine Learning & Data Science** | Predictive modeling, deep learning, statistical inference, experimental design, Power BI |
+| **Programming & Data** | Python, R, Java, Fortran, C++, SQL |
 | **Scientific Computing** | Wolfram Mathematica, numerical methods, Geant4 |
-| **Materials & Engineering** | X-ray diffraction, Rietveld refinement, TOPAS, HighScore Expert |
+| **Experimental & Materials Science** | Gamma-ray spectroscopy, X-ray diffraction, Rietveld refinement, electrochemistry, TOPAS, HighScore Expert |
 
 ## Selected Projects
 
-- **Industrial Predictive Maintenance** — Compressor anomaly detection and time-aware evaluation using real operational data.
-- **Gamma Spectrum Lab** — Gamma-ray spectral analysis, Poisson peak fitting and uncertainty estimation.
+- **Industrial Predictive Maintenance** — Compressor anomaly detection and time-aware model evaluation using real operational data.
+- **Gamma Spectrum Lab** — Poisson peak fitting, energy calibration, uncertainty estimation and scientific validation.
 - **Microwave-Assisted Materials Research** — Experimental characterization and phase evolution of chalcopyrite-based systems.
 
-Open to remote opportunities in data science, engineering, scientific computing, applied research and STEM education.
+The software project repositories are currently private pending public-release review.
+
+Research includes microwave-assisted materials synthesis and first-author work accepted by *Revista Mexicana de Física*.
+
+Open to remote and collaborative opportunities in machine learning, data science, scientific computing, applied engineering and STEM education.
