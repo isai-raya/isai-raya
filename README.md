@@ -1,6 +1,6 @@
 # Isaí Raya Farías, Ph.D.
 
-**Machine Learning · Engineering Physics · Scientific Computing**
+**Machine and Deep Learning · Engineering Physics · Scientific Computing**
 
 Engineering physicist with expertise in machine learning, predictive modeling and statistical analysis, supported by doctoral research in materials science and experimental physics. Experience in numerical methods, scientific software, deep learning and STEM education.
 
