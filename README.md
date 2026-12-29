@@ -26,9 +26,10 @@ Engineering physicist with expertise in machine learning, predictive modeling an
 
 - **Industrial Predictive Maintenance** — Compressor anomaly detection and time-aware model evaluation using real operational data.
 - **Gamma Spectrum Lab** — Poisson peak fitting, energy calibration, uncertainty estimation and scientific validation.
+- **[Energy Demand Forecasting & Grid Intelligence](https://github.com/isai-raya/energy-demand-forecasting)** — Hourly PJM demand forecasting with eight statistical, machine learning and neural models, temporal holdout evaluation, uncertainty analysis and interactive grid diagnostics.
 - **Microwave-Assisted Materials Research** — Experimental characterization and phase evolution of chalcopyrite-based systems.
 
-The software project repositories are currently private pending public-release review.
+Additional software projects remain under public-release review.
 
 Research includes microwave-assisted materials synthesis and first-author work accepted by *Revista Mexicana de Física*.
 
