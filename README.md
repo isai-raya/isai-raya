@@ -29,7 +29,7 @@ Engineering physicist with expertise in machine learning, predictive modeling an
 - **Energy Demand Forecasting & Grid Intelligence** — Hourly PJM demand forecasting with eight statistical, machine learning and neural models, temporal holdout evaluation, uncertainty analysis and interactive grid diagnostics.
 - **Microwave-Assisted Materials Research** — Experimental characterization and phase evolution of chalcopyrite-based systems.
 
-The software project repositories are currently private pending public-release review.
+**[Explore the interactive professional portfolio](https://isai-raya.github.io/professional-portfolio/)** — Three interactive demonstrations in predictive maintenance, gamma spectroscopy and electricity demand forecasting, using synthetic data. The underlying scientific repositories, methodology and original results remain private.
 
 Research includes microwave-assisted materials synthesis and first-author work accepted by *Revista Mexicana de Física*.
 
