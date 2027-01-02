@@ -35,7 +35,12 @@ Engineering physicist with a PhD and two master's degrees (Engineering Physics a
 
 The browser-based demonstrations use independent illustrative examples. Research code, unpublished experimental data, trained models and private evaluation results are retained in access-controlled repositories or local research archives.
 
-Research includes microwave-assisted materials synthesis and first-author work accepted by *Revista Mexicana de Física*.
+## Research & Publications
+
+Research spans applied machine learning for materials characterization and microwave-assisted materials synthesis, with first-author journal articles in:
+
+- *Computación y Sistemas* — **Machine Learning Models for UV–Vis Analysis of Silver nanoparticles Produced by Green Synthesis** (Vol. 31, No. 1, 2027).
+- *Revista Mexicana de Física* — research on nickel-containing chalcopyrite-based sulfide systems under microwave irradiation, with X-ray diffraction and quantitative Rietveld phase analysis.
 
 Open to remote and collaborative opportunities in machine learning, data science, scientific computing, applied engineering and STEM education. Based in Mexico. [LinkedIn](https://www.linkedin.com/in/isa%C3%AD-raya-far%C3%ADas-a6593b19b/) · [Email](mailto:irayaf85@gmail.com).
 
