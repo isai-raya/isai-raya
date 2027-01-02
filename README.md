@@ -1,8 +1,10 @@
 # Isaí Raya Farías, Ph.D.
 
-**Machine and Deep Learning · Engineering Physics · Scientific Computing**
+**Machine Learning & Deep Learning · Engineering Physics · Scientific Computing**
 
 Engineering physicist with expertise in machine learning, predictive modeling and statistical analysis, supported by doctoral research in materials science and experimental physics. Experience in numerical methods, scientific software, deep learning and STEM education.
+
+**[Explore the interactive portfolio →](https://isai-raya.github.io/professional-portfolio/)** — Five interactive projects in applied machine learning, scientific software and engineering.
 
 ## Academic Background
 
@@ -10,7 +12,7 @@ Engineering physicist with expertise in machine learning, predictive modeling an
 | :--- | :--- |
 | PhD in Engineering Physics | Materials science and electrochemistry |
 | MSc in Engineering Physics | Nuclear physics and gamma-ray spectroscopy |
-| Master's in Engineering (Data Science) | Machine learning, deep learning and statistical modeling |
+| Master’s in Data Science (coursework completed; degree pending) | Machine learning, deep learning and statistical modeling |
 | BSc in Physics and Mathematics | Quantum electrodynamics (QED), worldline formalism |
 
 ## Technical Expertise
@@ -27,10 +29,11 @@ Engineering physicist with expertise in machine learning, predictive modeling an
 - **Industrial Predictive Maintenance** — Compressor anomaly detection and time-aware model evaluation using real operational data.
 - **Gamma Spectrum Lab** — Poisson peak fitting, energy calibration, uncertainty estimation and scientific validation.
 - **Energy Demand Forecasting & Grid Intelligence** — Hourly PJM demand forecasting with eight statistical, machine learning and neural models, temporal holdout evaluation, uncertainty analysis and interactive grid diagnostics.
-- **Microwave-Assisted Materials Research** — Experimental characterization and phase evolution of chalcopyrite-based systems.
+- **Crystalline Phase Identification** — Diffraction physics, machine learning and numerical profile matching for materials characterization.
+- **Additive Manufacturing Optimization** — Gaussian process regression, predictive uncertainty and multi-objective screening of laser melt pool geometry.
 
-**[Explore the interactive professional portfolio](https://isai-raya.github.io/professional-portfolio/)** — Three interactive demonstrations in predictive maintenance, gamma spectroscopy and electricity demand forecasting, using synthetic data. The underlying scientific repositories, methodology and original results remain private.
+The browser-based demonstrations use independent illustrative examples. Research code, unpublished experimental data, trained models and private evaluation results are retained in access-controlled repositories or local research archives.
 
 Research includes microwave-assisted materials synthesis and first-author work accepted by *Revista Mexicana de Física*.
 
-Open to remote and collaborative opportunities in machine learning, data science, scientific computing, applied engineering and STEM education.
+Open to remote and collaborative opportunities in machine learning, data science, scientific computing, applied engineering and STEM education. Based in Mexico.
