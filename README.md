@@ -2,7 +2,7 @@
 
 **PhD in Engineering Physics · Machine Learning & Deep Learning · Data Science & Scientific Computing**
 
-Engineering physicist with a PhD and two master's degrees, with expertise in machine learning, predictive modeling and statistical analysis, supported by doctoral research in materials science and experimental physics. Professional experience in academic research and STEM education since 2017. Independent projects demonstrate applications of machine learning, numerical methods and scientific software across engineering, materials and health analytics.
+Engineering physicist with a PhD, an MSc in Engineering Physics and completed master's coursework in Data Science, with expertise in machine learning, predictive modeling and statistical analysis, supported by doctoral research in materials science and experimental physics. Professional experience in academic research and STEM education since 2017. Independent projects demonstrate applications of machine learning, numerical methods and scientific software across engineering, materials and health analytics.
 
 **[Explore the interactive portfolio →](https://isai-raya.github.io/professional-portfolio/)** — Interactive projects in applied machine learning, scientific software and engineering.
 
@@ -12,7 +12,7 @@ Engineering physicist with a PhD and two master's degrees, with expertise in mac
 | :--- | :--- |
 | PhD in Engineering Physics | Materials science and electrochemistry |
 | MSc in Engineering Physics | Nuclear physics and gamma-ray spectroscopy |
-| Master’s in Data Science (UVM) | Machine learning, deep learning and statistical modeling |
+| Master’s in Data Science (UVM; degree pending) | Machine learning, deep learning and statistical modeling |
 | BSc in Physics and Mathematics | Quantum electrodynamics (QED), worldline formalism |
 
 ## Technical Expertise
@@ -26,10 +26,10 @@ Engineering physicist with a PhD and two master's degrees, with expertise in mac
 
 ## Selected Independent Research and Software Projects
 
-- **Railway Compressor Predictive Maintenance** — Evaluated time-series anomaly detection against documented failure events, tracking warning time and alert workload. Retrospective assessment of one compressor; no operational deployment.
-- **Gamma Spectrum Lab** — Implemented Poisson peak fitting, energy calibration and uncertainty diagnostics. Simulated and measured spectra reviewed; no metrological certification.
-- **Energy Demand Forecasting & Grid Intelligence** — Compared day-ahead forecasts using a chronological holdout and evaluated error during high demand. Retrospective data; no live grid forecast.
-- **Crystalline Phase Identification** — Developed diffraction-informed phase screening and tested sensitivity to peak broadening, shifts and noise. Exploratory review of measured profiles; no quantitative phase refinement.
+- **[Railway Compressor Predictive Maintenance](https://isai-raya.github.io/professional-portfolio/#predictive-maintenance)** — Evaluated time-series anomaly detection against documented failure events, tracking warning time and alert workload. Retrospective assessment of one compressor; no operational deployment.
+- **[Gamma Spectrum Lab](https://isai-raya.github.io/professional-portfolio/#gamma-spectrum)** — Implemented Poisson peak fitting, energy calibration and uncertainty diagnostics. Simulated and measured spectra reviewed; no metrological certification.
+- **[Energy Demand Forecasting & Grid Intelligence](https://isai-raya.github.io/professional-portfolio/#energy-forecasting)** — Compared day-ahead forecasts using a chronological holdout and evaluated error during high demand. Retrospective data; no live grid forecast.
+- **[Crystalline Phase Identification](https://isai-raya.github.io/professional-portfolio/#crystalline-phases)** — Developed diffraction-informed phase screening and tested sensitivity to peak broadening, shifts and noise. Exploratory review of measured profiles; no quantitative phase refinement.
 - **[Additive Manufacturing Optimization](https://isai-raya.github.io/professional-portfolio/#additive-manufacturing)** — Used Gaussian process regression to compare melt pool geometry with design tolerances at unseen beam diameters. Internal holdout at fixed process conditions; no process certification.
 - **[Hospital Readmission Risk](https://isai-raya.github.io/professional-portfolio/#hospital-readmission)** — Separated patients across data partitions and evaluated screening trade-offs, calibration and subgroups. Retrospective internal evaluation; no clinical deployment.
 
