@@ -4,7 +4,7 @@
 
 Engineering physicist with expertise in machine learning, predictive modeling and statistical analysis, supported by doctoral research in materials science and experimental physics. Experience in numerical methods, scientific software, deep learning and STEM education.
 
-**[Explore the interactive portfolio →](https://isai-raya.github.io/professional-portfolio/)** — Six interactive projects in applied machine learning, scientific software and engineering.
+**[Explore the interactive portfolio →](https://isai-raya.github.io/professional-portfolio/)** — Interactive projects in applied machine learning, scientific software and engineering.
 
 ## Academic Background
 
