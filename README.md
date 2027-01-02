@@ -24,7 +24,7 @@ Engineering physicist with expertise in machine learning, predictive modeling an
 | **Scientific Computing** | Wolfram Mathematica, numerical methods, Geant4 |
 | **Experimental & Materials Science** | Gamma-ray spectroscopy, X-ray diffraction, Rietveld refinement, electrochemistry, TOPAS, HighScore Expert |
 
-## Selected Projects
+## Projects
 
 - **Industrial Predictive Maintenance** — Compressor anomaly detection and time-aware model evaluation using real operational data.
 - **Gamma Spectrum Lab** — Poisson peak fitting, energy calibration, uncertainty estimation and scientific validation.
