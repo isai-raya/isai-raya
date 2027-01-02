@@ -2,7 +2,7 @@
 
 **PhD in Engineering Physics · Machine Learning & Deep Learning · Data Science & Scientific Computing**
 
-Engineering physicist with expertise in machine learning, predictive modeling and statistical analysis, supported by doctoral research in materials science and experimental physics. Professional experience in academic research and STEM education since 2017. Independent projects demonstrate applications of machine learning, numerical methods and scientific software across engineering, materials and health analytics.
+Engineering physicist with a PhD and two master's degrees, with expertise in machine learning, predictive modeling and statistical analysis, supported by doctoral research in materials science and experimental physics. Professional experience in academic research and STEM education since 2017. Independent projects demonstrate applications of machine learning, numerical methods and scientific software across engineering, materials and health analytics.
 
 **[Explore the interactive portfolio →](https://isai-raya.github.io/professional-portfolio/)** — Interactive projects in applied machine learning, scientific software and engineering.
 
@@ -12,7 +12,7 @@ Engineering physicist with expertise in machine learning, predictive modeling an
 | :--- | :--- |
 | PhD in Engineering Physics | Materials science and electrochemistry |
 | MSc in Engineering Physics | Nuclear physics and gamma-ray spectroscopy |
-| Master’s program in Engineering, Data Science track (coursework completed; degree pending) | Machine learning, deep learning and statistical modeling |
+| Master’s in Data Science (UVM) | Machine learning, deep learning and statistical modeling |
 | BSc in Physics and Mathematics | Quantum electrodynamics (QED), worldline formalism |
 
 ## Technical Expertise
